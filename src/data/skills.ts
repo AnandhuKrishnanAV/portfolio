@@ -33,11 +33,11 @@ export const SKILLS: SkillEntry[] = [
     category: "data",
     body: [
       "Used wherever structured data needs filtering, grouping, and validation — from dashboard SQL panels to analytical extracts feeding Python and Excel.",
-      "Water pump dashboard included a query interface; analytical work for PathPilot and sales reporting also leans on SQL-style thinking.",
+      "Water pump dashboard included a query interface; analytical work for Stellenzu and sales reporting also leans on SQL-style thinking.",
     ],
     relatedProjectTitles: [
       "Predictive Analysis of Rural Water Pump Functionality",
-      "PathPilot",
+      "Stellenzu",
     ],
   },
   {
@@ -74,9 +74,9 @@ export const SKILLS: SkillEntry[] = [
     subtitle: "Semantic structure · accessibility-aware markup",
     category: "web",
     body: [
-      "Foundation for PathPilot and this portfolio: semantic sections, forms, and content structure before styling and behaviour layers.",
+      "Foundation for Stellenzu and this portfolio: semantic sections, forms, and content structure before styling and behaviour layers.",
     ],
-    relatedProjectTitles: ["PathPilot"],
+    relatedProjectTitles: ["Stellenzu"],
   },
   {
     id: "css",
@@ -86,7 +86,7 @@ export const SKILLS: SkillEntry[] = [
     body: [
       "Styling for product surfaces and marketing pages — from layout systems to scroll-driven experiences and dark-theme polish.",
     ],
-    relatedProjectTitles: ["PathPilot"],
+    relatedProjectTitles: ["Stellenzu"],
   },
   {
     id: "javascript",
@@ -96,7 +96,7 @@ export const SKILLS: SkillEntry[] = [
     body: [
       "Client-side behaviour for modern web apps — form flows, async data, and interactive components alongside HTML/CSS.",
     ],
-    relatedProjectTitles: ["PathPilot"],
+    relatedProjectTitles: ["Stellenzu"],
   },
   {
     id: "bootstrap",
@@ -106,7 +106,7 @@ export const SKILLS: SkillEntry[] = [
     body: [
       "Utility-first speed for dashboards and marketing pages when delivery time matters; pairs well with Django templates or static stacks.",
     ],
-    relatedProjectTitles: ["PathPilot"],
+    relatedProjectTitles: ["Stellenzu"],
   },
   {
     id: "django",
@@ -116,6 +116,6 @@ export const SKILLS: SkillEntry[] = [
     body: [
       "Full-stack Python web: models, admin, REST-style endpoints, and server-rendered or API-backed UIs — natural fit next to data work in the same language.",
     ],
-    relatedProjectTitles: ["PathPilot"],
+    relatedProjectTitles: ["Stellenzu"],
   },
 ];

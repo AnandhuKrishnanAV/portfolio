@@ -52,7 +52,7 @@ export const ARCH_SKILLS: Skill[] = [
     Icon: IconReact,
     description: "Component-based UI library",
     projects:
-      "PathPilot and this site use React for composable UI: modals, scroll-driven sections, and client-side state for project exploration. Hooks and a component model keep complex flows maintainable.",
+      "Stellenzu and this site use React for composable UI: modals, scroll-driven sections, and client-side state for project exploration. Hooks and a component model keep complex flows maintainable.",
   },
   {
     id: "typescript",
@@ -112,7 +112,7 @@ export const ARCH_SKILLS: Skill[] = [
     Icon: IconHtml5,
     description: "Semantic structure & accessibility",
     projects:
-      "PathPilot and this portfolio lean on semantic sections, landmarks, and dialog patterns so screen readers and keyboard users get a coherent experience alongside Tailwind styling.",
+      "Stellenzu and this portfolio lean on semantic sections, landmarks, and dialog patterns so screen readers and keyboard users get a coherent experience alongside Tailwind styling.",
   },
   {
     id: "css3",
@@ -172,7 +172,7 @@ export const ARCH_SKILLS: Skill[] = [
     Icon: IconSql,
     description: "Queries · joins · analytical extracts",
     projects:
-      "Used wherever structured data needs filtering and validation — from dashboard SQL panels to extracts feeding Python. The water-pump work included query-style exploration; PathPilot leans on relational thinking for job data.",
+      "Used wherever structured data needs filtering and validation — from dashboard SQL panels to extracts feeding Python. The water-pump work included query-style exploration; Stellenzu leans on relational thinking for job data.",
   },
   {
     id: "javascript",
@@ -182,7 +182,7 @@ export const ARCH_SKILLS: Skill[] = [
     Icon: IconJavaScript,
     description: "Browser logic · APIs · interactive UI",
     projects:
-      "Client-side behaviour for PathPilot and this portfolio — async flows, modals, and interactive components next to HTML/CSS. Shared language with Node for end-to-end fluency.",
+      "Client-side behaviour for Stellenzu and this portfolio — async flows, modals, and interactive components next to HTML/CSS. Shared language with Node for end-to-end fluency.",
   },
   {
     id: "bootstrap",
@@ -202,6 +202,6 @@ export const ARCH_SKILLS: Skill[] = [
     Icon: IconDjango,
     description: "Python web framework · ORM · APIs",
     projects:
-      "Full-stack Python: models, admin, and server-rendered or API-backed UIs — a natural fit beside data work in the same language, e.g. PathPilot-style product surfaces.",
+      "Full-stack Python: models, admin, and server-rendered or API-backed UIs — a natural fit beside data work in the same language, e.g. Stellenzu-style product surfaces.",
   },
 ];

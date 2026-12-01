@@ -30,55 +30,67 @@ export type ProjectEntry = {
 
 export const PROJECTS: ProjectEntry[] = [
   {
-    id: "pathpilot",
-    title: "PathPilot",
-    tag: "Project / Full Stack",
+    id: "stellenzu",
+    title: "Stellenzu",
+    tag: "Product / Full Stack",
     year: "2026",
     description:
-      "AI-Powered Job Market Analytics Platform — an end-to-end ML-driven application that ingests unstructured job data, applies NLP and LLM techniques, and produces structured decision outputs.",
-    thumbnailSrc: "/projects/pathpilot/landing.png",
-    thumbnailAlt: "PathPilot landing page with job search hero",
+      "AI-powered career platform (formerly PathPilot) — searches 50+ job boards, removes duplicates, ranks roles by match with AI, and pairs it with resume, cover-letter, and career-guidance tools. Live at stellenzu.com.",
+    thumbnailSrc: "/projects/stellenzu/landing.jpg",
+    thumbnailAlt:
+      "Stellenzu landing page — “Search once. Match everywhere.” hero with AI match score dashboard",
     caseStudy: {
       intro:
-        "PathPilot is a full-stack career platform that combines job discovery, assisted applications, resume tooling, and AI career guidance. The product surfaces structured insights from noisy job-market data and pairs them with conversational AI (Kyro) so users can plan next steps with confidence.",
+        "Stellenzu (rebranded from PathPilot) is a self-built, full-stack career platform and my product analytics portfolio piece. A data pipeline pulls structured listings from public job APIs (Greenhouse, Lever) into a Supabase/PostgreSQL backend, de-duplicates them on source URL, and ranks opportunities by match — so job seekers search once instead of across dozens of boards. Around that core sit an ATS-checked resume and cover-letter builder and Kyro, an LLM-powered career assistant. The app runs on Vercel with a custom domain.",
       highlights: [
-        "Job finder with keyword and location search tuned for real-world discovery flows",
-        "Tiered pricing (Explorer, Pro, Career Accelerator) with clear feature gating",
-        "Resume builder with scoring, templates, and AI-assisted suggestions",
-        "Career Guidance via Kyro — LLM-powered chat, suggested prompts, and voice-ready UX",
-        "Authenticated experience with sign-in and dashboard-style navigation",
+        "Job discovery across 50+ boards — AI de-duplication, noise removal, and match-score ranking",
+        "Ingestion pipeline: Python scrapers → Greenhouse/Lever public APIs → Supabase upsert with de-duplication on source URL",
+        "Resume & cover-letter builder with paired, ATS-checked templates and per-template ATS scores",
+        "Kyro — AI career assistant for interview prep, salary negotiation, skills gaps, and career pivots",
+        "Coin-based Free / Pro / Pro Max pricing so users only pay for the AI features they use",
+        "Deployed on Vercel + Supabase with a Cloudflare-registered custom domain (stellenzu.com)",
       ],
       links: [
         {
           label: "Visit live site",
-          href: "https://pathpilot-alpha-nine.vercel.app/",
+          href: "https://www.stellenzu.com/",
         },
       ],
       gallery: [
         {
-          src: "/projects/pathpilot/landing.png",
+          src: "/projects/stellenzu/landing.jpg",
           caption:
-            "Landing — hero, search, and feature cards (Job Finder, Assisted Apply, Resume Builder, Career Guidance).",
+            "Landing — “Search once. Match everywhere.” hero with AI match score, top matches, and application stats.",
         },
         {
-          src: "/projects/pathpilot/pricing.png",
+          src: "/projects/stellenzu/job-finder.jpg",
           caption:
-            "Pricing — Explorer, PathPilot Pro, and Career Accelerator plans in EUR.",
+            "Popular jobs — live listings with category filters, top-match highlight, and save-for-later.",
         },
         {
-          src: "/projects/pathpilot/resume-builder.png",
+          src: "/projects/stellenzu/why-stellenzu.jpg",
           caption:
-            "Resume Builder — sectioned editor, resume score, templates, and AI tips.",
+            "Why Stellenzu — traditional job search vs. AI-ranked, de-duplicated search in one place.",
         },
         {
-          src: "/projects/pathpilot/career-guidance.png",
+          src: "/projects/stellenzu/templates.jpg",
           caption:
-            "Career Guidance — Kyro AI assistant with prompts, chat, and sidebar feature list.",
+            "Templates — resume and matching cover-letter designs, each with an ATS score.",
         },
         {
-          src: "/projects/pathpilot/sign-in.png",
+          src: "/projects/stellenzu/career-guidance.jpg",
           caption:
-            "Sign in — split layout, OAuth options, and employer portal entry.",
+            "Career Guidance — Kyro AI assistant with suggested prompts, voice input, and topic tabs.",
+        },
+        {
+          src: "/projects/stellenzu/pricing.jpg",
+          caption:
+            "Pricing — coin-based Free, Pro, and Pro Max plans.",
+        },
+        {
+          src: "/projects/stellenzu/sign-in.jpg",
+          caption:
+            "Sign in — split layout with Google / GitHub OAuth and email login.",
         },
       ],
     },
