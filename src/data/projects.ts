@@ -33,7 +33,7 @@ export const PROJECTS: ProjectEntry[] = [
     id: "stellenzu",
     title: "Stellenzu",
     tag: "Product / Full Stack",
-    year: "2026",
+    year: "2024 – now",
     description:
       "AI-powered career platform (formerly PathPilot) — searches 50+ job boards, removes duplicates, ranks roles by match with AI, and pairs it with resume, cover-letter, and career-guidance tools. Live at stellenzu.com.",
     thumbnailSrc: "/projects/stellenzu/landing.jpg",
@@ -41,10 +41,12 @@ export const PROJECTS: ProjectEntry[] = [
       "Stellenzu landing page — “Search once. Match everywhere.” hero with AI match score dashboard",
     caseStudy: {
       intro:
-        "Stellenzu (rebranded from PathPilot) is a self-built, full-stack career platform and my product analytics portfolio piece. A data pipeline pulls structured listings from public job APIs (Greenhouse, Lever) into a Supabase/PostgreSQL backend, de-duplicates them on source URL, and ranks opportunities by match — so job seekers search once instead of across dozens of boards. Around that core sit an ATS-checked resume and cover-letter builder and Kyro, an LLM-powered career assistant. The app runs on Vercel with a custom domain.",
+        "Stellenzu (rebranded from PathPilot) is a self-built, full-stack career platform and my product analytics portfolio piece. It runs on a relational data model in PostgreSQL (Supabase), fed by an automated Python job-data pipeline that upserts structured listings, de-duplicates them on source URL, and ranks opportunities by match — so job seekers search once instead of across dozens of boards. Around that core sit an ATS-checked resume and cover-letter builder and Kyro, an LLM-powered career assistant. The app runs on Vercel with a custom domain.",
       highlights: [
         "Job discovery across 50+ boards — AI de-duplication, noise removal, and match-score ranking",
-        "Ingestion pipeline: Python scrapers → Greenhouse/Lever public APIs → Supabase upsert with de-duplication on source URL",
+        "Job-data pipeline in Python (Playwright, BeautifulSoup) with structured Supabase upserts and de-duplication on source URL",
+        "LLM-assisted processing with a locally hosted model (Ollama) to classify and structure unstructured job postings",
+        "Usage and data-quality metrics with reporting views to monitor data and product performance",
         "Resume & cover-letter builder with paired, ATS-checked templates and per-template ATS scores",
         "Kyro — AI career assistant for interview prep, salary negotiation, skills gaps, and career pivots",
         "Coin-based Free / Pro / Pro Max pricing so users only pay for the AI features they use",
