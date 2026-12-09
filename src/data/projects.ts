@@ -98,6 +98,82 @@ export const PROJECTS: ProjectEntry[] = [
     },
   },
   {
+    id: "profit-bot",
+    title: "Profit Bot",
+    tag: "Automation / Trading",
+    year: "2026 – now",
+    description:
+      "Intraday trading automation on Groww's official Trade API — rule-based buy, sell, and hold signals from a custom multi-strategy analytics tool, selling only at a profit. In development.",
+    thumbnailSrc: "/projects/profit-bot/cover.jpg",
+    thumbnailAlt:
+      "Profit Bot — intraday trading automation; Groww Trade API, Python, multi-strategy signals",
+    caseStudy: {
+      intro:
+        "Profit Bot is a personal project, currently in development: an automated intraday trading bot built on Groww's official Trade API. Instead of relying on a single indicator, it is driven by my own analytics tool that combines several strategies into one buy / sell / hold decision, with a hard rule that positions are only sold at a profit. The bot and its dashboard are hosted on a cloud server so they can run all day and be monitored from my phone.",
+      highlights: [
+        "Built on Groww's official Trade API rather than browser automation — reliable, supported order flow",
+        "Own analytics tool combining several strategies to drive buy, sell, and hold decisions",
+        "Rule-based signals with a sell-only-at-profit constraint",
+        "Cloud-hosted on an Ubuntu VPS so the bot and dashboard run 24/7",
+        "Simple mobile-friendly dashboard for monitoring positions and signals on the go",
+      ],
+      links: [],
+      gallery: [
+        {
+          src: "/projects/profit-bot/cover.jpg",
+          caption:
+            "Profit Bot — intraday trading automation (project cover; the dashboard is still in development).",
+        },
+      ],
+    },
+  },
+  {
+    id: "deutsch-taeglich",
+    title: "Deutsch täglich",
+    tag: "Mobile App / AI",
+    year: "2026 – now",
+    description:
+      "A German-learning phone app (PWA) for daily practice — AI voice speaking partner, grammar lessons, word games, exercises, and a new story every day. In development.",
+    thumbnailSrc: "/projects/deutsch-taeglich/overview.jpg",
+    thumbnailAlt:
+      "Deutsch täglich app screens — home, speaking practice, and daily story",
+    caseStudy: {
+      intro:
+        "Deutsch täglich is a mobile app I'm building to practise German every day, with speaking at its core. Lena, an AI voice partner, listens, replies, and gently corrects mistakes. Around her sit a B1–B2 grammar path, word games, exercises generated from my own mistakes, and a fresh story with exercises each day. It runs on free, non-proprietary AI models via Groq, and all learning history stays on the phone so the app adapts to how I learn without a cloud database.",
+      highlights: [
+        "Voice speaking partner — German speech-to-text (Whisper) plus an LLM tutor that corrects gently",
+        "Grammar learning path (A2–B2) with short explanations, listening examples, and quizzes",
+        "Personalised practice built from my own mistakes and saved words",
+        "Word games — article hunt, picture-to-word, letter scramble, plural practice",
+        "New daily story read aloud, with comprehension exercises",
+        "Privacy-first: learning history stored locally on the device; installable PWA deployed via GitHub and Vercel",
+      ],
+      links: [
+        {
+          label: "View on GitHub",
+          href: "https://github.com/AnandhuKrishnanAV/deutsch-taeglich",
+        },
+      ],
+      gallery: [
+        {
+          src: "/projects/deutsch-taeglich/overview.jpg",
+          caption:
+            "Home, speaking practice with Lena, and the daily story.",
+        },
+        {
+          src: "/projects/deutsch-taeglich/learn-practice.jpg",
+          caption:
+            "Grammar path, personalised exercises and word games, and the weekly streak tracker.",
+        },
+        {
+          src: "/projects/deutsch-taeglich/speak-read.jpg",
+          caption:
+            "Speaking scenarios, read-aloud story, and practice hub.",
+        },
+      ],
+    },
+  },
+  {
     id: "remote-ai",
     title: "Remote AI",
     tag: "AI / Automation",
